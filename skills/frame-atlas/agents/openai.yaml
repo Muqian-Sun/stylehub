@@ -1,4 +1,4 @@
 interface:
   display_name: "画风志 · Frame Atlas"
-  short_description: "从 32 种画风中选型，为新题材设计画面、静帧和视频提示词"
-  default_prompt: "用 $frame-atlas 的 215 东方青蓝工笔幻想，为月下渡口写一条静帧提示词和一条图生视频提示词。"
+  short_description: "从 80 种画风中选型，对照内置图片，为新题材设计静帧和视频提示词"
+  default_prompt: "用 $frame-atlas 对比 301 彩色皮影和 334 折纸立体场景，为同一场夜市写两版静帧和动态提示词。"
