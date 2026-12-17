@@ -1,0 +1,4 @@
+interface:
+  display_name: "破框漫画一镜到底 · Meta-Comic Video"
+  short_description: "策划并编写 2D 手绘角色破纸逃逸至实景桌面的一镜到底短片分镜、首帧与视频提示词"
+  default_prompt: "用 $meta-comic-video 以「古籍宣纸上的水墨小猫裁纸折船划向雨窗」为题材，设计 7 槽位分镜，并给出首帧锁图提示词和 45 秒一镜到底英文提示词。"
