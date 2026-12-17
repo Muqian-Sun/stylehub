@@ -1,6 +1,6 @@
 # 看图选画风
 
-共 80 种画风、81 张内置参考图。点名称打开对应指南。202 有两张图，分别对应城市穹顶和山谷城堡。
+共 81 种画风、82 张内置参考图。点名称打开对应指南。202 有两张图，分别对应城市穹顶和山谷城堡。
 
 [返回画风索引](../SKILL.md)
 
@@ -115,3 +115,11 @@
 | [345 · 赛博朋克夜景](../references/345-cyberpunk-night.md) | [346 · 即时成像相纸](../references/346-instant-film.md) | [347 · 工程蓝图](../references/347-engineering-blueprint.md) | [348 · 博物学图版](../references/348-natural-history-plate.md) |
 | --- | --- | --- | --- |
 | ![赛博朋克夜景](images/345a.webp) | ![即时成像相纸](images/346a.webp) | ![工程蓝图](images/347a.webp) | ![博物学图版](images/348a.webp) |
+
+## 第四辑 · 视频蒸馏
+
+以下样图为 StyleHub 原创生成，用于展示从动态影像案例蒸馏的风格。
+
+| [401 · 破框漫画实景逃逸](../references/401-meta-comic-escape.md) |
+| --- |
+| ![破框漫画实景逃逸](images/401a.webp) |

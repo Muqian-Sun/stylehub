@@ -1,14 +1,14 @@
 # StyleHub · 画风志
 
-一个中文 Skill，按需查阅 **80 种画风**。用名称、编号或记得的画面选风格，再把画法应用到自己的题材。每份指南都有一组原创静帧和动态提示词，以及画面跑偏时的修正建议。
+一个中文 Skill 集合：主技能 `frame-atlas` 按需查阅 **81 种画风**，用名称、编号或记得的画面选风格再迁移到自己的题材；另附专题导演技能 `meta-comic-video`，专门策划「二维手绘角色破纸逃逸至实景桌面」一镜到底短片。
 
-[看图选画风](skills/frame-atlas/assets/gallery.md) · [打开画风索引](skills/frame-atlas/SKILL.md) · [查看 81 张内置参考图](skills/frame-atlas/assets/images/)
+[看图选画风](skills/frame-atlas/assets/gallery.md) · [打开画风索引](skills/frame-atlas/SKILL.md) · [查看 82 张内置参考图](skills/frame-atlas/assets/images/) · [破框漫画一镜到底 Skill](skills/meta-comic-video/SKILL.md)
 
-第三辑新增 **48 种**。同样是窗边读书的孩子和猫，可以对照 [301 彩色皮影](skills/frame-atlas/references/301-colored-shadow-puppetry.md)、[325 蓝晒](skills/frame-atlas/references/325-cyanotype.md) 和 [333 等距微缩房间](skills/frame-atlas/references/333-isometric-room.md)，看背光、印迹和空间怎样改变叙事。
+第三辑新增 **48 种**。同样是窗边读书的孩子和猫，可以对照 [301 彩色皮影](skills/frame-atlas/references/301-colored-shadow-puppetry.md)、[325 蓝晒](skills/frame-atlas/references/325-cyanotype.md) 和 [333 等距微缩房间](skills/frame-atlas/references/333-isometric-room.md)，看背光、印迹和空间怎样改变叙事。第四辑收录从动态影像案例蒸馏的风格，首条为 [401 破框漫画实景逃逸](skills/frame-atlas/references/401-meta-comic-escape.md)。
 
 ## 怎么用
 
-下载仓库后，将 [`skills/frame-atlas/`](skills/frame-atlas/) 整个目录放进客户端的技能目录。保留 `SKILL.md`、`references/`、`assets/` 和 `agents/` 的相对位置。只想在项目中试用时，可将该目录放到目标项目的 `.agents/skills/frame-atlas/`，或直接让助手读取本仓库的入口文件。
+下载仓库后，将 [`skills/frame-atlas/`](skills/frame-atlas/) 或 [`skills/meta-comic-video/`](skills/meta-comic-video/) 整个目录放进客户端的技能目录。保留 `SKILL.md`、`references/`、`assets/` 和 `agents/` 的相对位置。只想在项目中试用时，可将所需目录放到目标项目的 `.agents/skills/`，或直接让助手读取本仓库的入口文件。
 
 在支持 `$技能名` 的客户端中，可以这样提问。
 
@@ -17,6 +17,8 @@
 > $frame-atlas 参考欧式手绘电影里窗外有城堡的那张。把旅人换成修鞋师，窗外换成海港，保留视线方向，写一段 5 秒的图生视频提示词。
 
 > $frame-atlas 用彩色皮影、折纸立体场景和苏绣丝线，各写一版「夜市卖糖画」，保持动作和取景一致。
+
+> $meta-comic-video 以「古籍宣纸上的水墨小猫裁纸折船划向雨窗」为题材，设计 7 槽位分镜，给我首帧锁图提示词和 45 秒一镜到底英文提示词。
 
 入口会按任务选读指南。选定一种风格时只需读一份，对比多种时才展开相关的几份。指南、色板和参考图都在 Skill 目录内，可离线查阅。直接出图或生成视频取决于客户端提供的工具。
 
@@ -202,6 +204,26 @@
 
 </details>
 
+## 第四辑 · 视频蒸馏 · 401
+
+从实景与动态影像案例蒸馏的风格，同步配套独立导演 Skill [meta-comic-video](skills/meta-comic-video/SKILL.md)（包含视觉声音圣经、五阶破墙机关库、45 秒一镜到底与 4 段首尾帧接力模板）。
+
+<details open>
+<summary>混合媒介 · 401</summary>
+
+| 编号 | 画风指南 | 辨识线索 | 内置参考图内容 |
+| --- | --- | --- | --- |
+| 401 | [破框漫画实景逃逸](skills/frame-atlas/references/401-meta-comic-escape.md) | 厚棉纸复古网点漫画躺在暗木桌上，纯 2D 手绘角色带着极细白纸边与真实长影破纸跃入微距实景 | 破纸剪边的红帽少年与木窗 |
+
+</details>
+
+## 专题导演 Skill
+
+| Skill | 入口 | 用途 |
+| --- | --- | --- |
+| `frame-atlas` | [skills/frame-atlas/SKILL.md](skills/frame-atlas/SKILL.md) | 81 种画风选型、对照图鉴与静帧/动态提示词编写 |
+| `meta-comic-video` | [skills/meta-comic-video/SKILL.md](skills/meta-comic-video/SKILL.md) | 「2D 角色破纸逃逸至实景桌面」一镜到底短片策划、机关组合与长/短模型提示词生成 |
+
 ## 来源与范围
 
 前两辑根据 Hailey 整理的《画风志 · Frame Atlas》提炼。第一辑 13 种，第二辑 19 种。202「欧式手绘电影」保留两套构图，共 33 张参考图。画风编号、名称、样片标题与色板沿用原图鉴。原图鉴未注明图片的公开转载许可。
@@ -210,4 +232,6 @@
 
 第三辑色板从各自的内置样图提取。先用 Pillow 的中位切分法归纳为 64 个候选色，再按画面中的明暗、主色与点缀色挑选 6 个，供换题材时参考。
 
-全部 80 份指南的换题材示例均为本仓库新写。图例用于说明视觉效果，不能单凭图例判定制作工艺。
+第四辑为 StyleHub 从动态影像案例蒸馏的扩充风格。401 方法论蒸馏自 `@dvorahfr` 公开的 Kling 4.5 45 秒一镜到底作品；内置参考图 `401a.webp` 为本仓库原创生成，色板从 `401a.webp` 实测采样。
+
+全部 81 份指南的换题材示例均为本仓库新写。图例用于说明视觉效果，不能单凭图例判定制作工艺。
